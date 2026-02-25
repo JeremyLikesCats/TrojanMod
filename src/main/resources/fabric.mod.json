@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "sodium",
+  "version": "${version}",
+  "name": "Sodium",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/sodium/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.sodium.sodium.client.SodiumDataGenerator"
+    ],
+    "client": [
+      "org.sodium.sodium.client.SodiumClient"
+    ],
+    "main": [
+      "org.sodium.sodium.Sodium"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}
